@@ -8,7 +8,7 @@ streamlit
 
 # 2. Audio & Video Processing
 openai-whisper
-yt-dlp
+yt-dlp[default]
 ffmpeg-python
 pydub
 soundfile
