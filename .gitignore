@@ -1,0 +1,69 @@
+
+# ==============================
+# Environment variables & secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+credentials.json
+service-account*.json
+
+# ==============================
+# Python environment
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# IDE and editor
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Generated media and downloads
+# ==============================
+downloads/
+uploads/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# ==============================
+# Generated project data
+# ==============================
+vector_db/
+chroma_db/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+logs/
+temp/
+tmp/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Streamlit
+# ==============================
+.streamlit/secrets.toml

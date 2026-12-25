@@ -1,0 +1,48 @@
+
+# ==========================================
+# AI MEETING ASSISTANT - REQUIREMENTS
+# ==========================================
+
+# 1. Frontend
+streamlit
+
+# 2. Audio & Video Processing
+openai-whisper
+yt-dlp
+ffmpeg-python
+pydub
+soundfile
+
+# 3. Machine Learning & Deep Learning
+torch
+torchaudio
+transformers
+sentence-transformers
+
+# 4. LangChain & LLM Integration
+langchain
+langchain-core
+langchain-community
+langchain-mistralai
+
+# 5. Vector Database & RAG
+chromadb
+langchain-chroma
+langchain-huggingface
+
+# 6. Environment & API Configuration
+python-dotenv
+
+# 7. PDF & TXT Export
+reportlab
+
+# 8. Data Processing
+numpy
+pandas
+
+# 9. Utilities
+tqdm
+requests
+
+
+langchain-groq
